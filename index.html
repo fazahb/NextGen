@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEXTGEN BARBERING | Barbering Courses in Mauritius</title>
+<meta name="description" content="NEXTGEN BARBERING teaches practical barbering in Mauritius: fundamentals, fades and modern cuts, and professional barber skills. Enquire today.">
+<link rel="canonical" href="https://YOUR-SITE.onrender.com/">
+<link rel="icon" type="image/png" href="favicon.png">
+<meta name="theme-color" content="#0a72da">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NEXTGEN BARBERING | Build Your Craft">
+<meta property="og:description" content="Learn the skills, confidence and creative mindset to build a career in barbering.">
+<meta property="og:image" content="https://YOUR-SITE.onrender.com/og-image.png">
+<meta property="og:url" content="https://YOUR-SITE.onrender.com/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"EducationalOrganization","name":"NEXTGEN BARBERING","description":"Barbering training: fundamentals, fades and modern cuts, professional barber skills.","url":"https://YOUR-SITE.onrender.com/","logo":"https://YOUR-SITE.onrender.com/logo.png","email":"burkutallymuz@gmail.com","telephone":"+230 5988 6617","address":{"@type":"PostalAddress","addressLocality":"Calebasses","addressCountry":"MU"}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#0a72da;
+  --deep:#045ebe;
+  --navy:#041a3a;
+  --ink:#0a1426;
+  --muted:#53627a;
+  --mist:#f4f9fe;
+  --light-blue:#e7f1fc;
+  --line:#d5e3f3;
+  --max:1200px;
+  --cut:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:#fff;color:var(--ink);font-family:'Archivo',system-ui,sans-serif;line-height:1.65;font-size:16px;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p{margin-top:0}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500;line-height:1.15;letter-spacing:-.01em;color:var(--navy)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+.blue{color:var(--blue)}
+.kick{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:1px;color:var(--blue);margin-bottom:22px}
+.kick:before{content:'';width:24px;height:2px;background:var(--blue)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--blue);color:#fff;border:0;padding:16px 30px;font:600 15px 'Archivo',sans-serif;cursor:pointer;transition:all .3s ease;border-radius:2px}
+.btn:hover{background:var(--deep);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+.btn.ghost{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy)}
+.btn.ghost:hover{background:var(--navy);color:#fff}
+
+/* Header & Navigation */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:box-shadow .3s,border-color .3s,background .3s}
+.site-header.is-stuck{box-shadow:0 8px 28px rgba(4,26,58,.06);border-bottom-color:var(--line);background:rgba(255,255,255,.98)}
+
+.nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0;transition:padding .3s}
+.site-header.is-stuck .nav{padding:10px 0}
+
+/* Logo */
+.logo{display:flex;align-items:center;text-decoration:none}
+.logo img{height:55px;width:auto;display:block;transition:height .3s}
+.site-header.is-stuck .logo img{height:45px}
+
+.navlinks{display:flex;gap:40px;font-weight:500;font-size:14px;position:absolute;left:50%;transform:translateX(-50%)}
+.navlinks a{padding:4px 0;color:var(--muted);transition:color .2s;position:relative}
+.navlinks a:hover, .navlinks a.active{color:var(--navy)}
+.navlinks a:after{content:'';position:absolute;bottom:0;left:0;width:0;height:1px;background:var(--blue);transition:width .3s}
+.navlinks a:hover:after, .navlinks a.active:after{width:100%}
+
+.nav-right{display:flex;align-items:center;gap:20px}
+.nav-right .btn{padding:10px 20px;font-size:14px}
+
+/* Hero Section */
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;padding:80px 0 100px;min-height:85vh}
+.hero-copy{padding-right:20px}
+.hero h1{font-size:clamp(44px,5vw,72px);margin:0 0 24px;line-height:1.1}
+.hero p{color:var(--muted);font-size:17px;max-width:440px;margin-bottom:40px;line-height:1.7}
+
+.hero-actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.circle-badge{width:110px;height:110px;border-radius:50%;border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;cursor:pointer;transition:all .3s;background:#fff}
+.circle-badge:hover{border-color:var(--blue);transform:rotate(5deg)}
+.circle-badge svg{width:16px;height:16px;fill:var(--blue);margin-bottom:4px}
+.circle-badge span{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:1px;color:var(--navy);line-height:1.2}
+
+/* Hero Image Squircle */
+.hero-image-wrap{position:relative;width:100%;aspect-ratio:1/1.15;max-width:500px;margin-left:auto}
+.hero-image-border{position:absolute;inset:0;border:1px solid var(--blue);border-radius: 48% 52% 40% 60% / 45% 55% 45% 55%;transform:scale(1.03) rotate(-3deg);opacity:.4;transition:all .5s}
+.hero-image-wrap:hover .hero-image-border{transform:scale(1.05) rotate(0deg);opacity:.8}
+.hero-image{position:relative;width:100%;height:100%;border-radius: 48% 52% 40% 60% / 45% 55% 45% 55%;overflow:hidden;background:var(--mist);display:flex;align-items:center;justify-content:center}
+.hero-image img{width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply;filter:contrast(1.1) sepia(.1) hue-rotate(180deg)}
+
+/* Strip */
+.strip{border-block:1px solid var(--line);background:var(--mist)}
+.strip .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.strip span{padding:24px 0 24px 24px;font-weight:600;font-size:14px;text-transform:uppercase;letter-spacing:.5px;border-left:1px solid var(--line);color:var(--navy)}
+.strip span:first-child{border-left:0;padding-left:0}
+
+/* Section Headers */
+.section{padding:100px 0}
+.section-title{font-size:clamp(36px,4vw,52px);margin-bottom:50px;text-align:left}
+
+/* Course Cards (Arched) */
+.courses-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.course-card{position:relative;display:flex;flex-direction:column;border-radius:200px 200px 0 0;overflow:hidden;background:var(--mist);border:1px solid var(--line);transition:transform .3s,box-shadow .3s}
+.course-card:hover{transform:translateY(-10px);box-shadow:0 20px 40px rgba(4,26,58,.08)}
+.course-img{width:100%;height:280px;background:var(--light-blue);position:relative;display:flex;align-items:flex-end;justify-content:center;padding-bottom:20px}
+.course-img .num{font-family:'Playfair Display',serif;font-size:80px;color:rgba(10,114,218,.15);font-weight:700;line-height:1;margin-bottom:auto;margin-top:60px}
+.course-content{padding:0 30px 40px;text-align:center;background:#fff;border-radius:200px 200px 0 0;margin-top:-60px;position:relative;z-index:2;box-shadow:0 -10px 20px rgba(255,255,255,0.8)}
+.course-badge{display:inline-block;padding:6px 14px;background:var(--light-blue);color:var(--deep);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;border-radius:20px;margin-bottom:16px}
+.course-content h3{font-family:'Archivo',sans-serif;font-size:20px;font-weight:700;margin-bottom:12px;letter-spacing:-.02em}
+.course-content p{font-size:14px;color:var(--muted);margin-bottom:24px;line-height:1.6}
+.course-content .btn{width:100%;padding:12px;font-size:13px;background:transparent;color:var(--navy);border:1px solid var(--line)}
+.course-card:hover .course-content .btn{background:var(--blue);color:#fff;border-color:var(--blue)}
+
+/* Dark Section */
+.dark{background:var(--navy);color:#fff;padding:110px 0}
+.dark h1, .dark h2, .dark h3{color:#fff}
+.dark .kick{color:#8fc2f8}.dark .kick:before{background:#8fc2f8}
+.dark .split{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.dark p{color:#b8cbe6;font-size:17px}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:34px 0 40px;border-top:1px solid #1f3a66}
+.check{padding:18px 12px 18px 0;border-bottom:1px solid #1f3a66;font-weight:500;font-size:15px;display:flex;gap:14px;align-items:center}
+.check:before{content:'';width:6px;height:6px;background:var(--blue);border-radius:50%;flex:none}
+.dark .btn{background:#fff;color:var(--navy)}.dark .btn:hover{background:var(--mist)}
+
+/* Banner */
+.banner{padding:60px 0 100px}
+.banner .box{background:var(--blue);color:#fff;padding:60px;display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center;border-radius:20px}
+.banner h2{font-size:clamp(32px,3vw,44px);margin-bottom:16px;color:#fff}
+.banner p{margin:0;max-width:460px;color:#dcecff;font-size:16px}
+.banner .btn{background:#fff;color:var(--deep);justify-self:end}.banner .btn:hover{background:var(--mist)}
+
+/* Contact */
+.contact{display:grid;grid-template-columns:.85fr 1.15fr;gap:80px;padding:40px 0 100px}
+.contact h2{font-size:clamp(36px,4vw,52px);margin-bottom:24px}
+.contact-copy>p{color:var(--muted);margin-bottom:40px}
+.detail{border-top:1px solid var(--line);padding:18px 0;display:flex;justify-content:space-between;gap:16px;font-size:15px}
+.detail span{color:var(--muted)}.detail strong{font-weight:600;color:var(--navy)}
+.contact-form{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.field{display:flex;flex-direction:column;gap:6px}.full{grid-column:1/-1}
+label{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:var(--muted)}
+input,select,textarea{width:100%;padding:12px 0;background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;color:var(--navy);font:inherit;font-size:16px;transition:border-color .2s}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);outline:none}
+textarea{min-height:100px;resize:vertical}
+.contact-form .btn{width:100%;margin-top:10px}
+.form-note{grid-column:1/-1;font-size:12px;color:var(--muted);text-align:center;margin-top:10px}
+
+/* Footer */
+.footer{background:var(--navy);color:#9db3d4;padding:40px 0;font-size:13px}
+.footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.footer img{height:40px;width:auto;display:block}
+
+/* Floating Back to Top Button */
+.back-to-top-fab {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 50px;
+  height: 50px;
+  background: var(--blue);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(10,114,218,0.4);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  transition: all 0.3s ease;
+  z-index: 99;
+}
+.back-to-top-fab.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.back-to-top-fab:hover {
+  background: var(--deep);
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(10,114,218,0.6);
+}
+.back-to-top-fab svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* Responsive */
+@media(max-width:960px){
+  .navlinks{display:none}
+  .hero{grid-template-columns:1fr;gap:50px;padding:60px 0}
+  .hero-copy{padding-right:0;text-align:center}
+  .hero p{margin:0 auto 30px}
+  .hero-actions{justify-content:center}
+  .hero-image-wrap{margin:0 auto}
+  .courses-grid{grid-template-columns:1fr;gap:40px}
+  .course-card{border-radius:150px 150px 0 0}
+  .dark .split,.contact,.banner .box{grid-template-columns:1fr}
+  .dark .split{gap:40px}
+  .banner .box{padding:40px}
+  .banner .btn{justify-self:start;margin-top:20px}
+  .contact{gap:50px}
+}
+@media(max-width:600px){
+  .strip .wrap{grid-template-columns:1fr}
+  .strip span{border-left:0;padding-left:0;border-top:1px solid var(--line);text-align:center}
+  .strip span:first-child{border-top:0}
+  .contact-form{grid-template-columns:1fr}
+  .checks{grid-template-columns:1fr}
+  .hero h1{font-size:36px}
+  .circle-badge{width:90px;height:90px}
+  .circle-badge span{font-size:9px}
+  .logo img{height:45px}
+  .footer .wrap{flex-direction:column;text-align:center;justify-content:center}
+  .back-to-top-fab{bottom: 20px; right: 20px; width: 45px; height: 45px;}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a href="#home" class="logo" aria-label="NEXTGEN BARBERING home">
+      <img src="logo.png" alt="NEXTGEN BARBERING logo">
+    </a>
+    <nav class="navlinks" aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#courses">Courses</a>
+      <a href="#about">Our Approach</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <a class="btn" href="#contact">Book Now</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Hero Section -->
+  <section class="wrap hero" id="home">
+    <div class="hero-copy">
+      <div class="kick">For the next generation</div>
+      <h1>Style and cuts<br>go hand in hand.</h1>
+      <p>Turn your passion into a profession. Learn the skills, confidence and creative mindset to shape your future in men's barbering at NEXTGEN BARBERING.</p>
+      
+      <div class="hero-actions">
+        <a class="btn" href="#courses">Explore Courses</a>
+        <div class="circle-badge" onclick="location.href='#contact'">
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+          <span>Enquire<br>Now</span>
+        </div>
+      </div>
+    </div>
+    
+    <div class="hero-image-wrap">
+      <div class="hero-image-border"></div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1593702288056-7927b442d0fa?q=80&w=1000&auto=format&fit=crop" alt="Men's Barbering" style="filter: grayscale(80%) contrast(1.1);">
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap">
+      <span>Learn the Craft</span>
+      <span>Build Confidence</span>
+      <span>Create Your Future</span>
+    </div>
+  </div>
+
+  <!-- Courses Section (Arched Cards) -->
+  <section class="section wrap" id="courses">
+    <h2 class="section-title">What we <span class="blue">Offer</span></h2>
+    
+    <div class="courses-grid">
+      <!-- Card 1 -->
+      <article class="course-card">
+        <div class="course-img">
+          <div class="num">01</div>
+        </div>
+        <div class="course-content">
+          <span class="course-badge">Foundation</span>
+          <h3>Barbering Fundamentals</h3>
+          <p>Start strong with clipper control, hygiene, tool handling, sectioning and the essential foundations of a great cut.</p>
+          <a href="#contact" class="btn">Beginner Friendly</a>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="course-card">
+        <div class="course-img">
+          <div class="num">02</div>
+        </div>
+        <div class="course-content">
+          <span class="course-badge">Technique</span>
+          <h3>Fades &amp; Modern Cuts</h3>
+          <p>Develop precision with fades, tapers, blending, line-ups and contemporary styles that clients ask for.</p>
+          <a href="#contact" class="btn">Build Your Technique</a>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="course-card">
+        <div class="course-img">
+          <div class="num">03</div>
+        </div>
+        <div class="course-content">
+          <span class="course-badge">Career</span>
+          <h3>Professional Barber Skills</h3>
+          <p>Grow your consultation, client care, shop readiness and personal brand to take your next step with confidence.</p>
+          <a href="#contact" class="btn">Career Focused</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="dark" id="about">
+    <div class="wrap split">
+      <div>
+        <div class="kick">More than a haircut</div>
+        <h2>The craft is in your hands.</h2>
+      </div>
+      <div>
+        <p>NEXTGEN BARBERING is built around a simple idea: great barbers are made through practice, patience and passion. Our goal is to help learners develop their technique, find their own style and prepare for opportunities in the barbering industry.</p>
+        <p>Bring the ambition. We’ll help you focus on the craft.</p>
+        <div class="checks">
+          <div class="check">Practical, skill-led learning</div>
+          <div class="check">Modern barbering techniques</div>
+          <div class="check">Confidence through practice</div>
+          <div class="check">A community that motivates</div>
+        </div>
+        <a class="btn" href="#contact">Talk to our team</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Banner -->
+  <section class="banner wrap">
+    <div class="box">
+      <div>
+        <h2>Your next chapter starts with a cut.</h2>
+        <p>Ready to turn your interest into a skill? Get in touch to learn about enrolment, course options and upcoming intakes.</p>
+      </div>
+      <a class="btn" href="#contact">Enquire now</a>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="wrap contact" id="contact">
+    <div class="contact-copy">
+      <div class="kick">Let’s get you started</div>
+      <h2>Let’s talk <span class="blue">barbering.</span></h2>
+      <p>Have questions about training or want to know when the next course starts? Send us a message and we’ll be happy to help.</p>
+      <div class="detail">
+        <span>Phone / WhatsApp</span>
+        <strong>+230 5988 6617</strong>
+      </div>
+      <div class="detail">
+        <span>Email</span>
+        <strong>burkutallymuz@gmail.com</strong>
+      </div>
+      <div class="detail">
+        <span>Location</span>
+        <strong>Calebasses, Mauritius</strong>
+      </div>
+    </div>
+
+    <form class="contact-form" id="enquiryForm">
+      <div class="field">
+        <label for="name">Your name</label>
+        <input id="name" name="name" placeholder="Full name" required>
+      </div>
+      <div class="field">
+        <label for="phone">Phone / WhatsApp</label>
+        <input id="phone" name="phone" placeholder="Your number" required>
+      </div>
+      <div class="field full">
+        <label for="email">Email address</label>
+        <input id="email" type="email" name="email" placeholder="you@example.com" required>
+      </div>
+      <div class="field full">
+        <label for="course">Interested in</label>
+        <select id="course" name="course">
+          <option>Barbering Fundamentals</option>
+          <option>Fades &amp; Modern Cuts</option>
+          <option>Professional Barber Skills</option>
+          <option>Not sure yet — tell me more</option>
+        </select>
+      </div>
+      <div class="field full">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Tell us what you’d like to learn…"></textarea>
+      </div>
+      <button class="btn full" type="submit">Send enquiry via WhatsApp</button>
+      <div class="form-note">This form opens WhatsApp with your enquiry.</div>
+    </form>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <a href="#home">
+      <img src="logo.png" alt="NEXTGEN BARBERING">
+    </a>
+    <span>© <span id="year"></span> NEXTGEN BARBERING. Built for the next generation.</span>
+  </div>
+</footer>
+
+<!-- Floating Back to Top Button -->
+<button id="backToTop" class="back-to-top-fab" aria-label="Go to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 19V5M5 12l7-7 7 7"/>
+  </svg>
+</button>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// Dynamic Sticky Header Logic
+const siteHeader = document.querySelector('.site-header');
+const navLinks = [...document.querySelectorAll('.navlinks a')];
+const navSections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+const backToTopBtn = document.getElementById('backToTop');
+
+function onScroll() {
+  // Sticky header shadow
+  siteHeader.classList.toggle('is-stuck', window.scrollY > 10);
+  
+  // Active nav link highlighting
+  let activeId = null;
+  navSections.forEach(sec => {
+    if (sec.getBoundingClientRect().top <= 150) {
+      activeId = sec.id;
+    }
+  });
+  
+  navLinks.forEach(a => {
+    a.classList.toggle('active', a.getAttribute('href') === '#' + activeId);
+  });
+
+  // Show/Hide Back to Top FAB
+  if (window.scrollY > 300) {
+    backToTopBtn.classList.add('show');
+  } else {
+    backToTopBtn.classList.remove('show');
+  }
+}
+
+window.addEventListener('scroll', onScroll, {passive: true});
+onScroll();
+
+// Scroll to top click handler
+backToTopBtn.addEventListener('click', () => {
+  window.scrollTo({
+    top: 0,
+    behavior: 'smooth'
+  });
+});
+
+// WhatsApp Submission Logic
+document.getElementById('enquiryForm').addEventListener('submit', e => {
+  e.preventDefault();
+
+  const f = new FormData(e.target);
+  const whatsappNumber = '23059886617'; // +230 5988 6617
+
+  const message = 
+`*NEXTGEN BARBERING — New Enquiry*
+
+*Course:* ${f.get('course')}
+*Name:* ${f.get('name')}
+*Phone:* ${f.get('phone')}
+*Email:* ${f.get('email')}
+
+*Message:*
+${f.get('message')}
+
+---
+_Sent from the NEXTGEN BARBERING website_`;
+
+  window.location.href = 'https://wa.me/' + whatsappNumber + '?text=' + encodeURIComponent(message);
+});
+</script>
+</body>
+</html>
