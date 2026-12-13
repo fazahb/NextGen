@@ -41,7 +41,7 @@ a{color:inherit;text-decoration:none}
 h1,h2,h3,p{margin-top:0}
 h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500;line-height:1.15;letter-spacing:-.01em;color:var(--navy)}
 :focus-visible{outline:3px solid var(--blue);outline-offset:4px}
-.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+.wrap{width:calc(100% - 44px);max-width:var(--max);margin-left:auto;margin-right:auto}
 .blue{color:var(--blue)}
 .kick{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:1px;color:var(--blue);margin-bottom:22px}
 .kick:before{content:'';width:24px;height:2px;background:var(--blue)}
@@ -88,6 +88,15 @@ h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500;line-height:1.15;l
 
 /* Hero Image Squircle */
 .hero-image-wrap{position:relative;width:100%;aspect-ratio:1/1.15;max-width:500px;margin-left:auto}
+@supports not (aspect-ratio:1/1){.hero-image-wrap:before{content:'';display:block;padding-top:115%}.hero-image-wrap>*{position:absolute!important;inset:0;top:0;left:0;right:0;bottom:0}}
+h1,h2,h3,p,strong,a{overflow-wrap:break-word}
+
+/* Mobile menu button */
+.menu-btn{display:none;width:44px;height:44px;padding:0;border:1px solid var(--line);background:#fff;border-radius:2px;align-items:center;justify-content:center;cursor:pointer;color:var(--navy);flex:none}
+.menu-btn svg{width:22px;height:22px}
+.menu-btn .i-close{display:none}
+.site-header.menu-open .menu-btn .i-open{display:none}
+.site-header.menu-open .menu-btn .i-close{display:block}
 .hero-image-border{position:absolute;inset:0;border:1px solid var(--blue);border-radius: 48% 52% 40% 60% / 45% 55% 45% 55%;transform:scale(1.03) rotate(-3deg);opacity:.4;transition:all .5s}
 .hero-image-wrap:hover .hero-image-border{transform:scale(1.05) rotate(0deg);opacity:.8}
 .hero-image{position:relative;width:100%;height:100%;border-radius: 48% 52% 40% 60% / 45% 55% 45% 55%;overflow:hidden;background:var(--mist);display:flex;align-items:center;justify-content:center}
@@ -193,7 +202,14 @@ textarea{min-height:100px;resize:vertical}
 
 /* Responsive */
 @media(max-width:960px){
-  .navlinks{display:none}
+  .menu-btn{display:inline-flex}
+  .navlinks{display:none;position:absolute;top:100%;left:0;right:0;transform:none;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(4,26,58,.08);padding:6px 18px 14px}
+  .site-header.menu-open .navlinks{display:flex}
+  .navlinks a{padding:15px 0;font-size:16px;font-weight:600;color:var(--navy);border-bottom:1px solid var(--line)}
+  .navlinks a:last-child{border-bottom:0}
+  .navlinks a:after{display:none}
+  .navlinks a.active{color:var(--blue)}
+  .nav-right{gap:10px}
   /* Single column that can never be wider than the screen */
   .hero,.dark .split,.contact,.banner .box{grid-template-columns:minmax(0,1fr)!important}
   .hero>*,.dark .split>*,.contact>*,.banner .box>*{min-width:0}
@@ -229,12 +245,12 @@ textarea{min-height:100px;resize:vertical}
   .nav-right .btn{padding:9px 16px;font-size:13px}
   .hero{padding:36px 0 56px;gap:40px;min-height:0}
   .kick{letter-spacing:2.5px;font-size:12px;margin-bottom:16px}
-  .hero h1{font-size:40px;line-height:1.08;margin-bottom:20px}
+  .hero h1{font-size:clamp(30px,10.5vw,42px);line-height:1.08;margin-bottom:20px}
   .hero p{font-size:16.5px;line-height:1.7}
   .hero-actions{gap:16px}
   .hero-image-wrap{max-width:340px}
   .section{padding:64px 0}
-  .section-title{font-size:36px;margin-bottom:32px;text-align:left}
+  .section-title{font-size:clamp(28px,9.5vw,36px);margin-bottom:32px;text-align:left}
   .strip span{padding:16px 0;font-size:13px;text-align:left;letter-spacing:1.5px}
 
   /* Course cards: shorter arch on phones */
@@ -245,29 +261,28 @@ textarea{min-height:100px;resize:vertical}
   .course-content{padding:0 22px 30px;margin-top:-40px;border-radius:120px 120px 0 0}
 
   .dark{padding:64px 0}
-  .dark h2{font-size:32px}
+  .dark h2{font-size:clamp(26px,8.5vw,32px)}
   .dark p{font-size:16px}
   .checks{margin:24px 0 32px}
   .dark .btn{width:100%}
 
   .banner{padding:40px 0 64px}
   .banner .box{padding:32px 24px;border-radius:16px;gap:8px}
-  .banner h2{font-size:28px}
+  .banner h2{font-size:clamp(23px,7.5vw,28px)}
   .banner .btn{width:100%;margin-top:16px}
 
   .contact{padding:20px 0 64px;gap:40px}
-  .contact h2{font-size:34px}
+  .contact h2{font-size:clamp(28px,9.5vw,34px)}
   .contact-copy>p{margin-bottom:28px}
   .detail{flex-direction:column;gap:2px;padding:14px 0}
   .detail strong{word-break:break-word}
   .contact-form{gap:20px}
 }
 @media(max-width:360px){
-  .hero h1{font-size:34px}
   .logo img{height:38px}
   .nav-right .btn{padding:8px 12px}
   .hero-actions .btn{padding:14px 22px}
-  .section-title,.contact h2{font-size:30px}
+  .kick{letter-spacing:1.5px}
 }
 /* Scroll reveal animations */
 .reveal{opacity:0;translate:0 50px;transition:opacity .9s ease var(--d,0s),translate .9s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
@@ -276,6 +291,7 @@ textarea{min-height:100px;resize:vertical}
 .reveal.in{opacity:1;translate:0 0}
 .course-card.reveal{transition:opacity .9s ease var(--d,0s),translate .9s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .3s,box-shadow .3s}
 @media(max-width:600px){.reveal.from-left{translate:-35px 0}.reveal.from-right{translate:35px 0}}
+.reveal.in,.reveal.from-left.in,.reveal.from-right.in{opacity:1;translate:0 0}
 
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -287,13 +303,17 @@ textarea{min-height:100px;resize:vertical}
     <a href="#home" class="logo" aria-label="NEXTGEN BARBERING home">
       <img src="logo.png" alt="NEXTGEN BARBERING logo">
     </a>
-    <nav class="navlinks" aria-label="Main">
+    <nav class="navlinks" id="mainNav" aria-label="Main">
       <a href="#home">Home</a>
       <a href="#courses">Courses</a>
       <a href="#about">Our Approach</a>
       <a href="#contact">Contact</a>
     </nav>
     <div class="nav-right">
+      <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+        <svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
       <a class="btn" href="#contact">Book Now</a>
     </div>
   </div>
@@ -477,6 +497,21 @@ textarea{min-height:100px;resize:vertical}
 
 <script>
 document.getElementById('year').textContent = new Date().getFullYear();
+
+// Mobile menu
+(function () {
+  const header = document.querySelector('.site-header');
+  const btn = header.querySelector('.menu-btn');
+  function setOpen(open) {
+    header.classList.toggle('menu-open', open);
+    btn.setAttribute('aria-expanded', open);
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  }
+  btn.addEventListener('click', () => setOpen(!header.classList.contains('menu-open')));
+  header.querySelectorAll('.navlinks a').forEach(a => a.addEventListener('click', () => setOpen(false)));
+  document.addEventListener('click', e => { if (!header.contains(e.target)) setOpen(false); });
+  window.addEventListener('resize', () => { if (window.innerWidth > 960) setOpen(false); });
+})();
 
 // Dynamic Sticky Header Logic
 const siteHeader = document.querySelector('.site-header');
