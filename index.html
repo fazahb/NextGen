@@ -34,7 +34,8 @@
   --cut:14px;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
+html{scroll-behavior:smooth;scroll-padding-top:90px;-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-x:hidden}
+img{max-width:100%}
 body{margin:0;background:#fff;color:var(--ink);font-family:'Archivo',system-ui,sans-serif;line-height:1.65;font-size:16px;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 h1,h2,h3,p{margin-top:0}
@@ -193,10 +194,13 @@ textarea{min-height:100px;resize:vertical}
 /* Responsive */
 @media(max-width:960px){
   .navlinks{display:none}
-  .hero{grid-template-columns:1fr;gap:50px;padding:60px 0}
-  .hero-copy{padding-right:0;text-align:center}
-  .hero p{margin:0 auto 30px}
-  .hero-actions{justify-content:center}
+  /* Single column that can never be wider than the screen */
+  .hero,.dark .split,.contact,.banner .box{grid-template-columns:minmax(0,1fr)!important}
+  .hero>*,.dark .split>*,.contact>*,.banner .box>*{min-width:0}
+  .hero{gap:50px;padding:60px 0}
+  .hero-copy{padding-right:0;text-align:left}
+  .hero p{margin:0 0 32px;max-width:none}
+  .hero-actions{justify-content:flex-start}
   .hero-image-wrap{margin:0 auto}
   .courses-grid{grid-template-columns:1fr;gap:40px}
   .course-card{border-radius:150px 150px 0 0}
@@ -224,13 +228,14 @@ textarea{min-height:100px;resize:vertical}
   .nav{padding:12px 0}
   .nav-right .btn{padding:9px 16px;font-size:13px}
   .hero{padding:36px 0 56px;gap:40px;min-height:0}
-  .hero .kick{justify-content:center}
-  .hero p{font-size:16px}
+  .kick{letter-spacing:2.5px;font-size:12px;margin-bottom:16px}
+  .hero h1{font-size:40px;line-height:1.08;margin-bottom:20px}
+  .hero p{font-size:16.5px;line-height:1.7}
   .hero-actions{gap:16px}
   .hero-image-wrap{max-width:340px}
   .section{padding:64px 0}
-  .section-title{font-size:34px;margin-bottom:32px;text-align:center}
-  .strip span{padding:16px 0;font-size:13px}
+  .section-title{font-size:36px;margin-bottom:32px;text-align:left}
+  .strip span{padding:16px 0;font-size:13px;text-align:left;letter-spacing:1.5px}
 
   /* Course cards: shorter arch on phones */
   .courses-grid{gap:28px}
@@ -258,7 +263,7 @@ textarea{min-height:100px;resize:vertical}
   .contact-form{gap:20px}
 }
 @media(max-width:360px){
-  .hero h1{font-size:31px}
+  .hero h1{font-size:34px}
   .logo img{height:38px}
   .nav-right .btn{padding:8px 12px}
   .hero-actions .btn{padding:14px 22px}
