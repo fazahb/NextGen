@@ -218,6 +218,51 @@ textarea{min-height:100px;resize:vertical}
   .logo img{height:45px}
   .footer .wrap{flex-direction:column;text-align:center;justify-content:center}
   .back-to-top-fab{bottom: 20px; right: 20px; width: 45px; height: 45px;}
+
+  /* Tighter mobile spacing */
+  .wrap{width:calc(100% - 36px)}
+  .nav{padding:12px 0}
+  .nav-right .btn{padding:9px 16px;font-size:13px}
+  .hero{padding:36px 0 56px;gap:40px;min-height:0}
+  .hero .kick{justify-content:center}
+  .hero p{font-size:16px}
+  .hero-actions{gap:16px}
+  .hero-image-wrap{max-width:340px}
+  .section{padding:64px 0}
+  .section-title{font-size:34px;margin-bottom:32px;text-align:center}
+  .strip span{padding:16px 0;font-size:13px}
+
+  /* Course cards: shorter arch on phones */
+  .courses-grid{gap:28px}
+  .course-card{border-radius:120px 120px 0 0}
+  .course-img{height:170px}
+  .course-img .num{font-size:60px;margin-top:34px}
+  .course-content{padding:0 22px 30px;margin-top:-40px;border-radius:120px 120px 0 0}
+
+  .dark{padding:64px 0}
+  .dark h2{font-size:32px}
+  .dark p{font-size:16px}
+  .checks{margin:24px 0 32px}
+  .dark .btn{width:100%}
+
+  .banner{padding:40px 0 64px}
+  .banner .box{padding:32px 24px;border-radius:16px;gap:8px}
+  .banner h2{font-size:28px}
+  .banner .btn{width:100%;margin-top:16px}
+
+  .contact{padding:20px 0 64px;gap:40px}
+  .contact h2{font-size:34px}
+  .contact-copy>p{margin-bottom:28px}
+  .detail{flex-direction:column;gap:2px;padding:14px 0}
+  .detail strong{word-break:break-word}
+  .contact-form{gap:20px}
+}
+@media(max-width:360px){
+  .hero h1{font-size:31px}
+  .logo img{height:38px}
+  .nav-right .btn{padding:8px 12px}
+  .hero-actions .btn{padding:14px 22px}
+  .section-title,.contact h2{font-size:30px}
 }
 /* Scroll reveal animations */
 .reveal{opacity:0;translate:0 50px;transition:opacity .9s ease var(--d,0s),translate .9s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
@@ -369,11 +414,11 @@ textarea{min-height:100px;resize:vertical}
       <p>Have questions about training or want to know when the next course starts? Send us a message and we’ll be happy to help.</p>
       <div class="detail">
         <span>Phone / WhatsApp</span>
-        <strong>+230 5988 6617</strong>
+        <strong><a href="https://wa.me/23059886617">+230 5988 6617</a></strong>
       </div>
       <div class="detail">
         <span>Email</span>
-        <strong>burkutallymuz@gmail.com</strong>
+        <strong><a href="mailto:burkutallymuz@gmail.com">burkutallymuz@gmail.com</a></strong>
       </div>
       <div class="detail">
         <span>Location</span>
